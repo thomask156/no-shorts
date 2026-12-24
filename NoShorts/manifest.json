@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "No Shorts for YouTube",
+  "description": "Hide Shorts on YouTube and return to Home when a Shorts link opens.",
+  "version": "1.0.1",
+  "icons": { "16": "16.png", "48": "48.png", "128": "128.png" },
+  "content_scripts": [{
+    "matches": ["https://www.youtube.com/*", "https://youtube.com/*", "https://m.youtube.com/*"],
+    "run_at": "document_start",
+    "css": ["hide.css"],
+    "js": ["block.js"]
+  }]
+}
